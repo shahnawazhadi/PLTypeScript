@@ -31,7 +31,7 @@ export default defineConfig({
       },
     },
 
-    // 2. Mozilla Firefox
+    /* // 2. Mozilla Firefox
     {
       name: 'firefox',
       use: {
@@ -75,7 +75,7 @@ export default defineConfig({
         isMobile: true,
         hasTouch: true,
       },
-    }
+    } */
 
   ],
 

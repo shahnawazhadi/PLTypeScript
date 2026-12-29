@@ -19,6 +19,7 @@ export default defineConfig({
     headless: false,
     trace: 'on-first-retry',
     screenshot: 'only-on-failure',
+    ignoreHTTPSErrors: true,
   },
 
   projects: [
